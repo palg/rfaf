@@ -1,0 +1,10 @@
+{
+  "name": "RFAF Football Manager",
+  "short_name": "RFAF Manager",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071711",
+  "theme_color": "#071711",
+  "icons": [{ "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
